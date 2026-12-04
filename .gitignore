@@ -1,0 +1,55 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments (keep 'env/' unignored because it is the project MDP package)
+.venv/
+venv/
+ENV/
+
+# Testing and coverage caches
+.pytest_cache/
+.coverage
+coverage.xml
+htmlcov/
+.tox/
+
+# Linters / type checkers
+.mypy_cache/
+.ruff_cache/
+
+# Distribution / build artifacts
+build/
+dist/
+*.egg-info/
+
+# Secrets & local environment variables
+.env
+.env.*
+*.pem
+*.key
+
+# Local databases & logs
+*.db
+*.sqlite3
+*.log
+
+# Large data / model checkpoints
+*.pt
+*.pth
+*.onnx
+*.h5
+*.parquet
+
+# Generated benchmark outputs & plots (reproducible via `python main.py`)
+results/
+
+# Repomix exports
+repomix-output.*
+
+# IDE & OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
